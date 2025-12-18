@@ -1,0 +1,40 @@
+{
+  "name": "corsed",
+  "version": "6.6.6",
+  "description": "Randomly throws inscrutable CORS errors to drive developers absolutely insane",
+  "main": "index.js",
+  "module": "index.mjs",
+  "types": "index.d.ts",
+  "scripts": {
+    "test": "echo \"Error: Access to testing at 'localhost' from origin 'your-machine' has been blocked by CORS policy\" && exit 1"
+  },
+  "keywords": [
+    "cors",
+    "chaos",
+    "evil",
+    "cursed",
+    "shitpost",
+    "debugging-nightmare",
+    "production-ready",
+    "enterprise",
+    "blockchain",
+    "AI-powered"
+  ],
+  "author": "Satan <satan@access-control-allow-origin.hell>",
+  "license": "WTFPL",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/quinnypig/CORSed.git"
+  },
+  "bugs": {
+    "url": "https://github.com/quinnypig/CORSed/issues"
+  },
+  "homepage": "https://github.com/quinnypig/CORSed#readme",
+  "engines": {
+    "node": ">=0.0.1"
+  },
+  "funding": {
+    "type": "individual",
+    "url": "https://www.youtube.com/watch?v=dQw4w9WgXcQ"
+  }
+}
